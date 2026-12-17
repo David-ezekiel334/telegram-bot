@@ -22,7 +22,7 @@ test("dist/exitCodes.js exports EXIT_* constants", () => {
   );
 });
 
-test("every EXIT_* export is an integer in 0-125", () => {
+test("every EXIT_* export is an integer in an allowed application or POSIX range", () => {
   for (const [name, value] of exitEntries) {
     assert.equal(
       typeof value,
